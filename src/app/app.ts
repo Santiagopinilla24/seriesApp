@@ -1,12 +1,12 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { SeriesListComponent } from './modules/series/components/series-list/series-list';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  standalone: true,
+  imports: [SeriesListComponent], 
+  templateUrl: './app.html'
 })
 export class App {
-  protected readonly title = signal('seriesApp');
+  title = 'TV Series Management';
 }
